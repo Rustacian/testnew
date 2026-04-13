@@ -1,0 +1,7 @@
+[package]
+name = "testnew"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fdb = { git = "https://codeberg.org/Rustacian/fdb-mirror.git", branch = "master" }
